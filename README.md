@@ -1,6 +1,6 @@
 # Adapty
 
-Adapty is a gem that provides some helpers for rails applications.
+Adapty is a gem that uses the Ports and Adapters pattern to access third-party applications, providing a decoupled architecture for Ruby integrations.
 
 ## Installation
 

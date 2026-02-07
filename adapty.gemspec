@@ -8,7 +8,8 @@ Gem::Specification.new do |spec|
   spec.authors = ["Lavenda Software"]
   spec.email = ["lavenda@lavenda.com.br"]
 
-  spec.summary = "Adapty is a gem that provides some helpers for rails applications."
+  spec.summary = "A Ruby gem implementing the Ports and Adapters pattern for third-party integrations."
+  spec.description = "Adapty is a gem that uses the Ports and Adapters pattern to access third-party applications, providing a decoupled architecture for Ruby integrations."
   spec.homepage = "https://github.com/LavendaSoftware/adapty"
   spec.license = "MIT"
   spec.required_ruby_version = ">= 3.2.0"
